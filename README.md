@@ -49,4 +49,4 @@ Our App is not intended for use by anyone under the age of 13. We do not knowing
 We may update our Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy within the App or through other appropriate means. You are advised to review this Privacy Policy periodically for any changes.
 8. Contact Us
 If you have any questions about this Privacy Policy, please contact us at:
-[Your Contact Email, e.g., support@calorif.ai]
+hciverug@gmail.com
